@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/v320/hero-pro.png" width="880" alt="UCalendar Pro：Windows 桌面日历、桌面组件、28 套主题与 AI 秘书">
+  <img src="assets/readme/v330/hero-pro.png" width="880" alt="UCalendar Pro：Windows 桌面日历、桌面组件、28 套主题与 AI 秘书">
 </p>
 
 <h1 align="center">UCalendar Pro</h1>
@@ -19,7 +19,7 @@
 <p align="center">
   <b>Windows 桌面日历 + AI 私人秘书。</b><br>
   任务栏时钟、日程、待办、项目、黄历、16 个桌面组件和 AI 秘书，收在同一张桌面。<br>
-  本地存储，不登录，不订阅，单文件约 11.2 MB。
+  本地存储，不登录，不订阅，单文件约 12.3 MB。
 </p>
 
 ## 一眼看懂
@@ -29,7 +29,7 @@
 - **会动手的 AI**：一句话建日程、查空、改期、写周报；先查真实数据，写入前确认
 - **项目不是一条待办**：阶段、进度、时间轴拖拽改期，月历项目条直达
 - **黄历 / 吉日**：1900–2100 离线宜忌、时辰吉凶、吉日筛选，找到日子直接加日程
-- **完整 Pro 能力**：28 套主题、项目管理、便签管理、日迹、时间册导出、今日节奏、每日打卡、系统监控、课程表、剪贴板历史、工作区预设、微信机器人、股票与音乐，全部在同一个版本里
+- **完整 Pro 能力**：28 套主题、项目管理、便签管理、截图标注与贴图、文字识别、日迹、时间册导出、今日节奏、每日打卡、系统监控、课程表、剪贴板历史、桌面布局预设、微信机器人、股票与音乐，全部在同一个版本里
 - **本地优先**：数据默认在 `%LOCALAPPDATA%\UCalendar`；exe 同目录有 `data\` 时自动用便携目录
 
 ## 16 个桌面组件，读同一份数据
@@ -90,7 +90,7 @@
 - **日迹**：每天留一段记录，AI 日迹分析师帮你复盘，从日程和文字里找模式
 - **今日节奏**：按精力与空闲时间排出今天先做什么，不只是一张待办清单
 - **时间册导出**：按日 / 周 / 月 / 年导出时间记录，Markdown 与长图都能带走
-- **工作区预设**：不同项目、不同场景一键切换，AI 和工作区文件各有自己的上下文
+- **桌面布局预设**：不同项目、不同场景一键切换
 
 ## AI 私人秘书，真的会动手
 
@@ -150,7 +150,7 @@ UCalendar 运行时扫码绑定微信，私聊即可查询和修改日程、待�
 
 ## 下载
 
-**UCalendar Pro v3.2.0**（约 11.2 MB，Windows 10 / 11）：[下载 UCalendar.exe](https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe)
+**UCalendar Pro v3.3.0**（约 12.3 MB，Windows 10 / 11）：[下载 UCalendar.exe](https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe)
 
 1. 下载 exe，双击运行，无需安装
 2. 左键点任务栏时钟呼出面板；右键时钟是快捷菜单
@@ -192,20 +192,20 @@ cd ..
 # 产物：src-tauri/target/release/UCalendar.exe
 ```
 
-技术栈：Tauri 2.12.5 · Rust（本地数据库 / rustls / Ed25519）· React 19 + antd · Vite。
+技术栈：Tauri 2.12.7 · Rust（本地数据库 / rustls / Ed25519）· React 19 + antd · Vite。
 
 ## 怎么支持
 
 日程和待办一直免费，没有广告、不订阅、不强制登录。20 元起自愿支持，感谢回馈 **UCalendar Pro**：
 
-- 解锁全部 16 个桌面组件、28 套主题与工作区预设
+- 解锁全部 16 个桌面组件、28 套主题与桌面布局预设
 - 解锁项目管理、便签管理、日迹、时间册导出、今日节奏
 - 解锁自定义任务栏时钟、微信机器人、剪贴板历史、股票行情与音乐频谱
 - 前 100 位记为**创始支持者**，其余为**同行者**（可匿名）
 - 优先答疑，作者亲自回复
 
 <p align="center">
-  <img src="assets/readme/support.png?v=3.2.0" width="220" alt="UCalendar 作者微信二维码">
+  <img src="assets/readme/support.png?v=3.3.0" width="220" alt="UCalendar 作者微信二维码">
 </p>
 
 操作：面板右下角「怎么支持」→ 扫码加好友 → 发红包 → 收到支持码后填回同一页面。
