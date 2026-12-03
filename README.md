@@ -19,7 +19,7 @@
 <p align="center">
   <b>Windows 桌面日历 + AI 私人秘书。</b><br>
   任务栏时钟、日程、待办、项目、黄历、16 个桌面组件和 AI 秘书，收在同一张桌面。<br>
-  本地存储，不登录，不订阅，单文件约 12.3 MB。
+  本地存储，不登录，不订阅，单文件约 13.0 MB。
 </p>
 
 ## 一眼看懂
@@ -144,13 +144,31 @@ UCalendar 运行时扫码绑定微信，私聊即可查询和修改日程、待�
 
 ## 行情与音乐（Pro）
 
+<p align="center">
+  <img src="assets/readme/v350/music-widget.png" width="800" alt="UCalendar Pro 音乐播放组件：系统媒体、播放进度、滚动歌词与播放控制">
+</p>
+
 - **股票行情**：自选最多 20 只，实时行情 + K 线，多源自动回退；支持红涨绿跌 / 绿涨红跌、刷新频率和 K 线周期
-- **音乐播放**：GSMTC 系统媒体会话，封面 / 歌名 / 进度 / 播放控制；5 种布局 + 6 种系统混音频谱，不用登录
+- **音乐播放**：独立音乐页支持五平台歌曲 / 歌单 / 榜单搜索、最近搜索与收藏；系统媒体与本地队列、跨平台换源、重启续播和滚动歌词；5 种布局 + 6 种系统混音频谱，不用登录
 - **胶囊栏**：收起后的组件汇总到全局胶囊栏，支持拖动排序和「全部展开」
+
+## 截图、贴图与文字识别（Pro）
+
+<p align="center">
+  <img src="assets/readme/v350/shot-tool.png" width="880" alt="UCalendar Pro 截图工具：区域截图、10 种标注、精确尺寸、边缘吸附、OCR 与二维码">
+</p>
+
+- **截图**：区域 / 窗口 / 全屏 / 滚动长截图，10 种标注；精确宽高、6px 边缘吸附、自动识别界面元素与橡皮擦
+- **识别**：框选 OCR、二维码识别，结果可复制；截图工具条按内容自适应，窄窗不溢出
+- **贴图**：钉图可拖动缩放、置顶穿透、Ctrl+V 拼贴；GIF 保留动画，管理页支持标题、分组、搜索、批量删除
+
+<p align="center">
+  <img src="assets/readme/v350/pins.png" width="880" alt="UCalendar Pro 贴图管理：分组、搜索、批量删除与贴图卡片">
+</p>
 
 ## 下载
 
-**UCalendar Pro v3.3.0**（约 12.3 MB，Windows 10 / 11）：[下载 UCalendar.exe](https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe)
+**UCalendar Pro v3.5.0**（约 13.0 MB，Windows 10 / 11）：[下载 UCalendar.exe](https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe)
 
 1. 下载 exe，双击运行，无需安装
 2. 左键点任务栏时钟呼出面板；右键时钟是快捷菜单
@@ -205,7 +223,7 @@ cd ..
 - 优先答疑，作者亲自回复
 
 <p align="center">
-  <img src="assets/readme/support.png?v=3.3.0" width="220" alt="UCalendar 作者微信二维码">
+  <img src="assets/readme/support.png?v=3.5.0" width="220" alt="UCalendar 作者微信二维码">
 </p>
 
 操作：面板右下角「怎么支持」→ 扫码加好友 → 发红包 → 收到支持码后填回同一页面。
