@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/v330/hero-pro.png" width="880" alt="UCalendar Pro：Windows 桌面日历、桌面组件、28 套主题与 AI 秘书">
+  <img src="assets/readme/v360/hero-pro.png" width="880" alt="UCalendar Pro：Windows 桌面日历、桌面组件、28 套主题与 AI 秘书">
 </p>
 
 <h1 align="center">UCalendar Pro</h1>
@@ -35,7 +35,7 @@
 ## 16 个桌面组件，读同一份数据
 
 <p align="center">
-  <img src="assets/readme/v320/widgets-pro.png" width="880" alt="UCalendar Pro 16 个桌面组件：月历、日程/待办、天气、番茄钟、便签、倒计时、世界时钟、秒表、时间进度、项目进度、股票行情、音乐播放、每日打卡、系统监控、课程表、剪贴板历史">
+  <img src="assets/readme/v360/widgets-pro.png" width="880" alt="UCalendar Pro 16 个桌面组件：月历、日程/待办、天气、番茄钟、便签、倒计时、世界时钟、秒表、时间进度、项目进度、股票行情、音乐播放、每日打卡、系统监控、课程表、剪贴板历史">
 </p>
 
 **不是静态展示卡。** 主面板改完，桌面上的组件立刻同步；组件收起后汇总到全局胶囊栏，点击或悬停展开。
@@ -132,13 +132,13 @@ UCalendar 运行时扫码绑定微信，私聊即可查询和修改日程、待�
 ## 28 套主题，换一种桌面气质
 
 <p align="center">
-  <img src="assets/readme/v300/themes-pro.png" width="880" alt="UCalendar Pro 28 套主题外观：编号 01–28，支持字体与字号">
+  <img src="assets/readme/v360/themes-pro.png" width="880" alt="UCalendar Pro 28 套主题外观：编号 01–28，支持字体与字号">
 </p>
 
 从深色、浅色、护眼、暖阳到智核、蒙德里安、勃艮第，编号 01–28，设置里一屏看全。面板、设置、弹窗和桌面组件同步换肤；支持切换字体与字号。
 
 - **默认主题**：首启「墨劫」
-- **智核**：AI 科技风深色主题，主面板顶部为翻页时钟
+- **智核**：AI 科技风深色主题，主面板顶部为日期卡
 - **主题画廊**：编号 + 名字 + 主色点，当前项描边打勾，一屏 28 套
 - **字体与字号**：全局 UI 字体与字号统一生效，跨窗口同步
 
@@ -168,7 +168,7 @@ UCalendar 运行时扫码绑定微信，私聊即可查询和修改日程、待�
 
 ## 下载
 
-**UCalendar Pro v3.5.0**（约 13.0 MB，Windows 10 / 11）：[下载 UCalendar.exe](https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe)
+**UCalendar Pro v3.6.0**（约 13.0 MB，Windows 10 / 11）：[下载 UCalendar.exe](https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe)
 
 1. 下载 exe，双击运行，无需安装
 2. 左键点任务栏时钟呼出面板；右键时钟是快捷菜单
@@ -223,7 +223,7 @@ cd ..
 - 优先答疑，作者亲自回复
 
 <p align="center">
-  <img src="assets/readme/support.png?v=3.5.0" width="220" alt="UCalendar 作者微信二维码">
+  <img src="assets/readme/support.png?v=3.6.0" width="220" alt="UCalendar 作者微信二维码">
 </p>
 
 操作：面板右下角「怎么支持」→ 扫码加好友 → 发红包 → 收到支持码后填回同一页面。
