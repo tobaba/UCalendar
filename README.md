@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/v360/hero-pro.png" width="880" alt="UCalendar Pro：Windows 桌面日历、桌面组件、28 套主题与 AI 秘书">
+  <img src="assets/readme/v380/hero-pro.png" width="880" alt="UCalendar Pro：Windows 桌面日历、桌面组件、28 套主题与 AI 秘书">
 </p>
 
 <h1 align="center">UCalendar Pro</h1>
@@ -19,7 +19,7 @@
 <p align="center">
   <b>Windows 桌面日历 + AI 私人秘书。</b><br>
   任务栏时钟、日程、待办、项目、黄历、16 个桌面组件和 AI 秘书，收在同一张桌面。<br>
-  本地存储，不登录，不订阅，单文件约 13.0 MB。
+  本地存储，不登录，不订阅，单文件约 13.6 MB。
 </p>
 
 ## 一眼看懂
@@ -29,13 +29,13 @@
 - **会动手的 AI**：一句话建日程、查空、改期、写周报；先查真实数据，写入前确认
 - **项目不是一条待办**：阶段、进度、时间轴拖拽改期，月历项目条直达
 - **黄历 / 吉日**：1900–2100 离线宜忌、时辰吉凶、吉日筛选，找到日子直接加日程
-- **完整 Pro 能力**：28 套主题、项目管理、便签管理、截图标注与贴图、文字识别、日迹、时间册导出、今日节奏、每日打卡、系统监控、课程表、剪贴板历史、桌面布局预设、微信机器人、股票与音乐，全部在同一个版本里
+- **完整 Pro 能力**：28 套主题、项目管理、便签管理、截图标注与贴图、文字识别、隐私速览 / 网页助手、日迹、时间册导出、今日节奏、每日打卡、系统监控、课程表、剪贴板历史、桌面布局预设、微信机器人、股票与音乐，全部在同一个版本里
 - **本地优先**：数据默认在 `%LOCALAPPDATA%\UCalendar`；exe 同目录有 `data\` 时自动用便携目录
 
 ## 16 个桌面组件，读同一份数据
 
 <p align="center">
-  <img src="assets/readme/v360/widgets-pro.png" width="880" alt="UCalendar Pro 16 个桌面组件：月历、日程/待办、天气、番茄钟、便签、倒计时、世界时钟、秒表、时间进度、项目进度、股票行情、音乐播放、每日打卡、系统监控、课程表、剪贴板历史">
+  <img src="assets/readme/v380/widgets-pro.png" width="880" alt="UCalendar Pro 16 个桌面组件：月历、日程/待办、天气、番茄钟、便签、倒计时、世界时钟、秒表、时间进度、项目进度、股票行情、音乐播放、每日打卡、系统监控、课程表、剪贴板历史">
 </p>
 
 **不是静态展示卡。** 主面板改完，桌面上的组件立刻同步；组件收起后汇总到全局胶囊栏，点击或悬停展开。
@@ -62,7 +62,7 @@
 ## 不只日历，是一张工作台
 
 <p align="center">
-  <img src="assets/readme/v300/capabilities.png" width="880" alt="UCalendar Pro 项目管理、黄历吉日与 AI 秘书真实界面">
+  <img src="assets/readme/v380/capabilities.png" width="880" alt="UCalendar Pro 项目管理、黄历吉日与 AI 秘书真实界面">
 </p>
 
 ### 项目管理（Pro）
@@ -86,7 +86,7 @@
 
 ### 便签、日迹与今日节奏（Pro）
 
-- **便签管理页**：彩色便签、标签、星标、搜索、归档，桌面便签与快速记录共用一份数据
+- **便签管理页**：彩色便签、标签、星标、搜索、归档，桌面便签与快速记录共用一份数据；Markdown 便签支持 http(s) 远程图片
 - **日迹**：每天留一段记录，AI 日迹分析师帮你复盘，从日程和文字里找模式
 - **今日节奏**：按精力与空闲时间排出今天先做什么，不只是一张待办清单
 - **时间册导出**：按日 / 周 / 月 / 年导出时间记录，Markdown 与长图都能带走
@@ -95,7 +95,7 @@
 ## AI 私人秘书，真的会动手
 
 <p align="center">
-  <img src="assets/readme/v300/ai-pro.png" width="880" alt="UCalendar Pro AI 私人秘书：8 个预设智能体、技能、记忆与检查点">
+  <img src="assets/readme/v380/ai-pro.png" width="880" alt="UCalendar Pro AI 私人秘书：8 个预设智能体、技能、记忆与检查点">
 </p>
 
 ```text
@@ -113,6 +113,25 @@ AI：已写入日历
 - **技能与记忆**：工作区 `skills/` 放技能说明，输入 `/` 直接选择并注入；支持跨会话记忆和检查点
 - **多服务商**：DeepSeek、任意 OpenAI 兼容接口、Claude；Key 自己填，只存本机
 - **安全边界**：写日程、删数据、执行命令都要确认；文件操作限定在工作目录
+
+## 隐私速览，把网页也收进桌面（Pro）
+
+<p align="center">
+  <img src="assets/readme/v380/browser-ai.png" width="880" alt="UCalendar Pro 隐私速览：独立 InPrivate 浏览器打开网页，右侧网页助手总结当前页">
+</p>
+
+**看一眼，不留痕。** 独立 InPrivate 会话打开网页，关闭窗口后 Cookie、缓存和登录状态都会清除；下载、权限申请和弹出窗口默认拦截，页面不能调用宿主对象或向本机发送消息。
+
+- **网页助手**：右侧栏围绕当前页总结、翻译、追问；引用选中文字，回答可复制、存为便签或重新回答
+- **页面图片**：收集 `img`、懒加载、CSS 背景和 `og:image`；按最小边筛选，直接钉图
+- **长截图 / 钉图**：网页右键开始长截图，不需要截图 overlay；图片可以钉到桌面
+- **转 Markdown**：Readability + Turndown 提取正文，预览 / 源码双视图，可复制、存便签或保存 `.md`
+- **地址栏**：只放行 http(s)，裸域补全协议，其他文本走 Bing 搜索
+- **本地处理**：截图、便签、图片和长图都在本机完成；AI 只在你主动触发时使用
+
+<p align="center">
+  <img src="assets/readme/v380/browser-markdown.png" width="880" alt="UCalendar Pro 网页转 Markdown：正文预览、源码编辑、复制、存便签或保存 md 文件">
+</p>
 
 ### 微信机器人（Pro）
 
@@ -132,7 +151,7 @@ UCalendar 运行时扫码绑定微信，私聊即可查询和修改日程、待�
 ## 28 套主题，换一种桌面气质
 
 <p align="center">
-  <img src="assets/readme/v360/themes-pro.png" width="880" alt="UCalendar Pro 28 套主题外观：编号 01–28，支持字体与字号">
+  <img src="assets/readme/v380/themes-pro.png" width="880" alt="UCalendar Pro 28 套主题外观：编号 01–28，支持字体与字号">
 </p>
 
 从深色、浅色、护眼、暖阳到智核、蒙德里安、勃艮第，编号 01–28，设置里一屏看全。面板、设置、弹窗和桌面组件同步换肤；支持切换字体与字号。
@@ -145,7 +164,7 @@ UCalendar 运行时扫码绑定微信，私聊即可查询和修改日程、待�
 ## 行情与音乐（Pro）
 
 <p align="center">
-  <img src="assets/readme/v350/music-widget.png" width="800" alt="UCalendar Pro 音乐播放组件：系统媒体、播放进度、滚动歌词与播放控制">
+  <img src="assets/readme/v380/music-widget.png" width="800" alt="UCalendar Pro 音乐播放组件：系统媒体、播放进度、滚动歌词与播放控制">
 </p>
 
 - **股票行情**：自选最多 20 只，实时行情 + K 线，多源自动回退；支持红涨绿跌 / 绿涨红跌、刷新频率和 K 线周期
@@ -155,7 +174,7 @@ UCalendar 运行时扫码绑定微信，私聊即可查询和修改日程、待�
 ## 截图、贴图与文字识别（Pro）
 
 <p align="center">
-  <img src="assets/readme/v350/shot-tool.png" width="880" alt="UCalendar Pro 截图工具：区域截图、10 种标注、精确尺寸、边缘吸附、OCR 与二维码">
+  <img src="assets/readme/v380/shot-tool.png" width="880" alt="UCalendar Pro 截图工具：区域截图、10 种标注、精确尺寸、边缘吸附、OCR 与二维码">
 </p>
 
 - **截图**：区域 / 窗口 / 全屏 / 滚动长截图，10 种标注；精确宽高、6px 边缘吸附、自动识别界面元素与橡皮擦
@@ -163,12 +182,12 @@ UCalendar 运行时扫码绑定微信，私聊即可查询和修改日程、待�
 - **贴图**：钉图可拖动缩放、置顶穿透、Ctrl+V 拼贴；GIF 保留动画，管理页支持标题、分组、搜索、批量删除
 
 <p align="center">
-  <img src="assets/readme/v350/pins.png" width="880" alt="UCalendar Pro 贴图管理：分组、搜索、批量删除与贴图卡片">
+  <img src="assets/readme/v380/pins.png" width="880" alt="UCalendar Pro 贴图管理：分组、搜索、批量删除与贴图卡片">
 </p>
 
 ## 下载
 
-**UCalendar Pro v3.6.0**（约 13.0 MB，Windows 10 / 11）：[下载 UCalendar.exe](https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe)
+**UCalendar Pro v3.8.0**（约 13.6 MB，Windows 10 / 11）：[下载 UCalendar.exe](https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe)
 
 1. 下载 exe，双击运行，无需安装
 2. 左键点任务栏时钟呼出面板；右键时钟是快捷菜单
@@ -210,7 +229,7 @@ cd ..
 # 产物：src-tauri/target/release/UCalendar.exe
 ```
 
-技术栈：Tauri 2.12.7 · Rust（本地数据库 / rustls / Ed25519）· React 19 + antd · Vite。
+技术栈：Tauri 2.13 · Rust（本地数据库 / rustls / Ed25519）· React 19 + antd · Vite。
 
 ## 怎么支持
 
@@ -218,12 +237,12 @@ cd ..
 
 - 解锁全部 16 个桌面组件、28 套主题与桌面布局预设
 - 解锁项目管理、便签管理、日迹、时间册导出、今日节奏
-- 解锁自定义任务栏时钟、微信机器人、剪贴板历史、股票行情与音乐频谱
+- 解锁自定义任务栏时钟、微信机器人、剪贴板历史、隐私速览、股票行情与音乐频谱
 - 前 100 位记为**创始支持者**，其余为**同行者**（可匿名）
 - 优先答疑，作者亲自回复
 
 <p align="center">
-  <img src="assets/readme/support.png?v=3.6.0" width="220" alt="UCalendar 作者微信二维码">
+  <img src="assets/readme/support.png?v=3.8.0" width="220" alt="UCalendar 作者微信二维码">
 </p>
 
 操作：面板右下角「怎么支持」→ 扫码加好友 → 发红包 → 收到支持码后填回同一页面。
