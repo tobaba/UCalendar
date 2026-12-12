@@ -1,6 +1,8 @@
 <p align="center">
   <a href="https://tobaba.github.io/ucalendar-site/">SITE</a>
   &nbsp;·&nbsp;
+  <a href="https://tobaba.github.io/ucalendar-site/manual/">MANUAL</a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/tobaba/UCalendar/releases/latest">DOWNLOAD</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/tobaba/UCalendar/releases">RELEASES</a>
@@ -19,7 +21,7 @@
 <p align="center">
   <b>Windows 桌面日历 + AI 私人秘书。</b><br>
   任务栏时钟、日程、待办、项目、黄历、16 个桌面组件和 AI 秘书，收在同一张桌面。<br>
-  本地存储，不登录，不订阅，单文件约 13.6 MB。
+  本地存储，不登录，不订阅，单文件约 15.4 MB。
 </p>
 
 ## 一眼看懂
@@ -29,8 +31,25 @@
 - **会动手的 AI**：一句话建日程、查空、改期、写周报；先查真实数据，写入前确认
 - **项目不是一条待办**：阶段、进度、时间轴拖拽改期，月历项目条直达
 - **黄历 / 吉日**：1900–2100 离线宜忌、时辰吉凶、吉日筛选，找到日子直接加日程
+- **我的主页 + 重要日**：日期头、快速添加与卡片墙；节假日 / 生日 / 纪念日 / 倒数日 / 节日 / 节气，记录可图钉成桌面倒计时卡
 - **完整 Pro 能力**：28 套主题、项目管理、便签管理、截图标注与贴图、文字识别、隐私速览 / 网页助手、日迹、时间册导出、今日节奏、每日打卡、系统监控、课程表、剪贴板历史、桌面布局预设、微信机器人、股票与音乐，全部在同一个版本里
 - **本地优先**：数据默认在 `%LOCALAPPDATA%\UCalendar`；exe 同目录有 `data\` 时自动用便携目录
+
+## 我的主页，把一天摊开
+
+<p align="center">
+  <img src="assets/readme/v390/home-pro.png" width="880" alt="UCalendar 3.9 我的主页：日期头、快速添加、今日时间线、天气、重要日、便签与本周日历">
+</p>
+
+**免费功能。** 日期头 + 快速添加 + 卡片墙：今日时间线、天气、重要日、便签和本周日历；拖拽排序、移除与恢复默认。左栏可内嵌日历、待办、便签、日常、音乐、重要日、课程表、时间册、AI 秘书、贴图管理、项目管理和回收站，不用再开一堆窗口。
+
+## 重要日，把日子记住
+
+<p align="center">
+  <img src="assets/readme/v390/important-days.png" width="880" alt="UCalendar 3.9 重要日：节假日、生日、纪念日、倒数日、节日与节气">
+</p>
+
+**免费功能。** 节假日（含调休）、生日、纪念日、倒数日、节日、节气六个分区；支持星标、备注、提前 0/1/3/7 天提醒、纪念模板与里程碑、图标识别。每条记录都能图钉成桌面倒计时卡，重启后自动恢复；只读的节假日、节日和节气也能固定。
 
 ## 16 个桌面组件，读同一份数据
 
@@ -126,7 +145,7 @@ AI：已写入日历
 - **页面图片**：收集 `img`、懒加载、CSS 背景和 `og:image`；按最小边筛选，直接钉图
 - **长截图 / 钉图**：网页右键开始长截图，不需要截图 overlay；图片可以钉到桌面
 - **转 Markdown**：Readability + Turndown 提取正文，预览 / 源码双视图，可复制、存便签或保存 `.md`
-- **地址栏**：只放行 http(s)，裸域补全协议，其他文本走 Bing 搜索
+- **地址栏**：只放行 http(s) 与本机文件，裸域补全协议，本地联想与内联补全不联网，其他文本走 Bing 搜索；选中文字可直接 Bing 搜索
 - **本地处理**：截图、便签、图片和长图都在本机完成；AI 只在你主动触发时使用
 
 <p align="center">
@@ -187,7 +206,7 @@ UCalendar 运行时扫码绑定微信，私聊即可查询和修改日程、待�
 
 ## 下载
 
-**UCalendar Pro v3.8.0**（约 13.6 MB，Windows 10 / 11）：[下载 UCalendar.exe](https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe)
+**UCalendar Pro v3.9.0**（约 15.4 MB，Windows 10 / 11）：[下载 UCalendar.exe](https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe)
 
 1. 下载 exe，双击运行，无需安装
 2. 左键点任务栏时钟呼出面板；右键时钟是快捷菜单
@@ -242,7 +261,7 @@ cd ..
 - 优先答疑，作者亲自回复
 
 <p align="center">
-  <img src="assets/readme/support.png?v=3.8.0" width="220" alt="UCalendar 作者微信二维码">
+  <img src="assets/readme/support.png?v=3.9.0" width="220" alt="UCalendar 作者微信二维码">
 </p>
 
 操作：面板右下角「怎么支持」→ 扫码加好友 → 发红包 → 收到支持码后填回同一页面。
