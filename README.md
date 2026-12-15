@@ -1,15 +1,15 @@
 <p align="center">
-  <a href="https://tobaba.github.io/ucalendar-site/">SITE</a>
+  <a href="https://tobaba.github.io/ucalendar-site/">官网</a>
   &nbsp;·&nbsp;
-  <a href="https://tobaba.github.io/ucalendar-site/manual/">MANUAL</a>
+  <a href="https://tobaba.github.io/ucalendar-site/manual/">使用手册</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/tobaba/UCalendar/releases/latest">DOWNLOAD</a>
+  <a href="https://github.com/tobaba/UCalendar/releases/latest">下载</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/tobaba/UCalendar/releases">RELEASES</a>
+  <a href="https://github.com/tobaba/UCalendar/releases">版本发布</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/tobaba/UCalendar/issues">ISSUES</a>
+  <a href="https://github.com/tobaba/UCalendar/issues">问题反馈</a>
   &nbsp;·&nbsp;
-  <a href="#怎么支持">SUPPORT</a>
+  <a href="#怎么支持">支持作者</a>
 </p>
 
 <p align="center">
@@ -42,7 +42,6 @@
 <p align="center">
   <img src="assets/readme/v311/home-pro.png" width="880" alt="UCalendar 3.11 我的主页：日期头、快速添加、今日时间线、天气、重要日、便签、速达与本周日历">
 </p>
-
 **免费功能。** 日期头 + 快速添加 + 卡片墙：今日时间线、天气、重要日、便签、速达和本周日历，默认布局就是这样；卡片可拖拽排序、移除与恢复默认，速达卡还能切换自动或指定分区。左栏可内嵌日历、待办、便签、速达、日常、音乐、重要日、课程表、时间册、AI 秘书、贴图管理、项目管理和回收站，不用再开一堆窗口。
 
 ## 重要日，把日子记住
@@ -71,7 +70,6 @@
 <p align="center">
   <img src="assets/readme/v311/backup-pro.png" width="660" alt="UCalendar 3.11 设置中的备份与恢复：立即备份、从备份恢复">
 </p>
-
 **免费功能。** 设置 → 常规 →「备份与恢复」一键把数据库、设置、组件布局、便签、附件、贴图、剪贴板图片、股票自选、天气城市与工作区打包成 ZIP；换机时选「从备份恢复」即可。
 
 - 恢复前先解压到暂存目录，失败自动回滚，成功后应用重启
