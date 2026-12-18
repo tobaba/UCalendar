@@ -3,7 +3,7 @@
 <p align="center">
   <b>Windows 桌面日历 + AI 私人秘书。</b><br>
   任务栏时钟、日程、待办、项目、黄历、速达启动台、16 个桌面组件和 AI 秘书，收在同一张桌面。<br>
-  本地存储，不登录，不订阅，单文件约 16.1 MB。
+  单文件绿色版（约 16.1 MB），不登录、无广告、不是订阅，数据本地存储（本机 SQLite）。
 </p>
 
 <p align="center">
@@ -41,7 +41,7 @@
 - **速达启动台**：应用、网页、文件统一搜索启动，支持分类、分区、扫描导入、拖入添加与全局热键，主页卡片直达
 - **备份与恢复**：设置里一键打包数据库、设置、便签、贴图与剪贴板图片为 ZIP；恢复自动暂存，失败回滚
 - **完整 Pro 能力**：28 套主题、项目管理、便签管理、截图标注与贴图、OCR / 二维码、内置浏览器 / 网页助手、日迹、时间册、今日节奏、每日打卡、系统监控、课程表、剪贴板历史、桌面布局预设、微信机器人、股票与音乐，全部在同一个版本里
-- **本地优先**：数据默认在 `%LOCALAPPDATA%\UCalendar`；exe 同目录有 `data\` 时自动用便携目录
+- **单文件绿色版 · 本地优先**：约 16.1 MB，不登录、无广告、不是订阅，数据本地存储（本机 SQLite）；默认在 `%LOCALAPPDATA%\UCalendar`，exe 同目录有 `data\` 时自动用便携目录
 
 ## 3.11.2 稳定正式版：截图干净，番茄钟准点
 
@@ -252,7 +252,7 @@ UCalendar 运行时扫码绑定微信，私聊即可查询和修改日程、待�
 
 ## 下载
 
-**UCalendar Pro v3.11.2 稳定正式版**（约 16.1 MB，Windows 10 / 11）：[下载 UCalendar.exe](https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe)
+**UCalendar Pro v3.11.2 稳定正式版**（单文件绿色版，约 16.1 MB，Windows 10 / 11；不登录、无广告、不是订阅，数据本地存储）：[下载 UCalendar.exe](https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe)
 
 1. 下载 exe，双击运行，无需安装
 2. 左键点任务栏时钟呼出面板；右键时钟是快捷菜单
@@ -272,6 +272,11 @@ Pro 单文件使用 `CN=UCalendar Studio` 代码签名；SmartScreen 首次运�
 <details>
 <summary>AI 功能必须联网吗？</summary>
 需要 API Key 与你选择的服务商；不配置时其余功能照常使用。
+</details>
+
+<details>
+<summary>Pro 要登录、有广告或订阅吗？</summary>
+都不。UCalendar Pro 是单文件绿色版：不登录、无广告、不是订阅，数据本地存储（本机 SQLite）。一次自愿支持，永久解锁。
 </details>
 
 <details>
@@ -298,7 +303,7 @@ cd ..
 
 ## 怎么支持
 
-日程和待办一直免费，没有广告、不订阅、不强制登录。自愿支持，永久解锁 **UCalendar Pro**：
+日程和待办一直免费。**UCalendar Pro** 是单文件绿色版：不登录、无广告、不是订阅，数据本地存储（本机 SQLite）。觉得有用，再自愿支持，永久解锁：
 
 - 解锁全部 16 个桌面组件、28 套主题与桌面布局预设
 - 解锁项目管理、便签管理、日迹、时间册导出、今日节奏
