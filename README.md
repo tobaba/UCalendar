@@ -123,7 +123,7 @@
 ## 不只日历，是一张工作台
 
 <p align="center">
-  <img src="assets/readme/v312/capabilities.png" width="880" alt="UCalendar 项目管理、黄历吉日与 AI 秘书真实界面">
+  <img src="assets/readme/v312/capabilities.png" width="880" alt="UCalendar 项目管理与黄历吉日真实界面">
 </p>
 
 ### 项目管理
@@ -263,7 +263,7 @@ UCalendar 运行时扫码绑定微信，私聊即可查询和修改日程、待�
 </p>
 
 <p align="center">
-  <img src="assets/readme/v312/pin-menu.png" width="540" alt="UCalendar 贴图右键菜单：分组与旋转翻转子菜单">
+  <img src="assets/readme/v312/pin-menu.png" width="880" alt="UCalendar 贴图右键菜单：分组与旋转翻转子菜单">
 </p>
 
 ## 下载
